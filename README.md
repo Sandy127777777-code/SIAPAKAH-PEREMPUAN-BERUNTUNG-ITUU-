@@ -17,7 +17,7 @@ Website kejutan romantis statis (HTML, CSS, dan JavaScript) yang dioptimalkan un
     ├── images/
     │   └── her-photo.jpg
     └── music/
-        └── romantic-melody.wav
+        └── you-lany.mp3
 ```
 
 ## Cara Mengubah Pesan Romantis
